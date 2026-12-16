@@ -64,15 +64,6 @@ body {
   color: #000;
 }
 
-
-
-
-
-
-
-
-
-
 /* Display Section Css */
 .dark-section {
   margin-top: 70px;
@@ -331,10 +322,6 @@ width: 100%;
   }
 }
 
-
-
-
-
 /* Client Section css */
 
 .clients-section {
@@ -387,9 +374,6 @@ width: 100%;
 }
 }
 
-
-
-
 /* Slider Container */
 .slider-container {
   overflow: hidden;
@@ -439,8 +423,6 @@ width: 100%;
       transform: translateX(calc(-50%));
   }
 }
-
-
 
 /* Product Card Section Css */
 .services-section {
