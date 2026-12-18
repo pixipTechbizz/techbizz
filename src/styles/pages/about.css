@@ -1,0 +1,309 @@
+.page-about .header-section {
+  position: relative;
+  background-image: url('/assets/img/abouttechnizz.webp');
+  background-size: cover;
+  background-position: center;
+  height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.page-about .header-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.page-about .header-content {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1.5s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-about .header-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.page-about .header-subtitle {
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+.page-about .about-section img {
+  max-height: 350px;
+  object-fit: cover;
+}
+
+.page-about .stats-section {
+  background: linear-gradient(90deg, #720d9e, #1c0726);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.page-about .stat-item {
+  margin-bottom: 30px;
+}
+
+.page-about .stat-item h3 {
+  font-size: 2.5rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+.page-about .stat-item p {
+  font-size: 1.2rem;
+  margin: 5px 0 0;
+}
+
+.page-about .stat-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #ffd700;
+}
+
+.page-about .fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.page-about .values-section {
+  background: linear-gradient(90deg, #720d9e, #1c0726);
+  color: #fffefe;
+  padding: 80px 0;
+}
+
+.page-about .values-section h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.page-about .values-section .col-md-4 {
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #fcfbfc;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  flex: 1;
+  margin: 10px;
+}
+
+.page-about .values-section .col-md-4:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.page-about .values-section .icon {
+  font-size: 50px;
+  color: #4b9eda;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.page-about .values-section .icon:hover {
+  transform: rotate(360deg);
+}
+
+.page-about .values-section h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #000;
+}
+
+.page-about .values-section p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  opacity: 0.8;
+  color: #0d041b;
+}
+
+.page-about .values-section .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.page-about .content-section {
+  color: black;
+  padding: 30px 0;
+  margin-top: 50px;
+}
+
+.page-about .content-text h1 {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+}
+
+.page-about .content-text h1::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #8f6cf6;
+}
+
+.page-about .content-text p {
+  word-wrap: break-word;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.page-about .cctv-section {
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  color: #fff;
+  padding: 50px 30px;
+}
+
+.page-about .cctv-section h1 {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+}
+
+.page-about .cctv-section h1::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #8f6cf6;
+}
+
+.page-about .cctv-section p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.page-about .feature-list li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.page-about .btn-primary {
+  background-color: #8f6cf6;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.page-about .btn-primary:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.page-about .why-choose-us {
+  padding: 20px 20px;
+}
+
+.page-about .feature-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #dfbbef;
+  border: none;
+  height: 100%;
+}
+
+.page-about .feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+.page-about .feature-card h4 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #42106d;
+}
+
+.page-about .feature-card p {
+  color: #292c2f;
+  line-height: 1.6;
+}
+
+.page-about .feature-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+  display: inline-block;
+  color: #0d041b;
+}
+
+.page-about .wow-section {
+  padding: 60px 0;
+}
+
+.page-about .wow-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.page-about .wow-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: justify;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .page-about .wow-section {
+    text-align: center;
+  }
+}
+
+.page-about .mission-section {
+  background-color: #f6efef;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.page-about .mission-heading {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.page-about .mission-content {
+  max-width: 800px;
+  margin: 0 auto 1rem;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+}

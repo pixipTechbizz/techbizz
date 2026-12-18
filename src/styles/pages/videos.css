@@ -1,0 +1,221 @@
+.page-videos .header {
+  background: url('/assets/img/video.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.page-videos .header-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(18, 17, 17, 0.689);
+  backdrop-filter: blur(2px);
+}
+
+.page-videos .header h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(-50px);
+  animation: slideUp 1.5s ease-out forwards;
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-videos .section {
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 80px 5%;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.page-videos .section:nth-child(even) {
+  flex-direction: row-reverse;
+  background-color: #111827;
+}
+
+.page-videos .video-wrapper {
+  flex: 1 1 500px;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.page-videos .video-wrapper:hover {
+  transform: scale(1.02);
+}
+
+.page-videos video {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.page-videos .content {
+  flex: 1 1 400px;
+}
+
+.page-videos .content h1 {
+  font-size: 2rem;
+  color: #7dd3fc;
+}
+
+.page-videos .content p {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .page-videos .section {
+    flex-direction: column !important;
+    padding: 50px 20px;
+  }
+  .page-videos .header h1 {
+    font-size: 2.2rem;
+  }
+}
+
+.page-videos .led-installation-section {
+  background: linear-gradient(135deg, #f7f9fc, #e0ecf9);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.page-videos .section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+.page-videos .section-description {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.page-videos .process-list li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.page-videos .video-wrapper-4by3 {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  padding-top: 75%;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.page-videos .video-wrapper-4by3 video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+
+.page-videos .republic-gallery-section {
+  background: #f9fbfd;
+  border-top: 3px solid #d50000;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.05);
+}
+
+.page-videos .gallery-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #d50000;
+}
+
+.page-videos .gallery-img-wrapper {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.page-videos .gallery-img-wrapper:hover {
+  transform: translateY(-5px);
+}
+
+.page-videos .gallery-img {
+  transition: transform 0.5s ease;
+  width: 100%;
+  height: auto;
+}
+
+.page-videos .gallery-img-wrapper:hover .gallery-img {
+  transform: scale(1.1);
+}
+
+.page-videos .contact-section {
+  background: linear-gradient(135deg, #1a0360, #6610f2);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+  display: block;
+  min-height: auto;
+}
+
+.page-videos .contact-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.page-videos .contact-text {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  opacity: 0.9;
+}
+
+.page-videos .contact-btn {
+  display: inline-block;
+  background: #fff;
+  color: #030630;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 12px 25px;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  border: none;
+}
+
+.page-videos .contact-btn:hover {
+  background: #ffc107;
+  color: #000;
+  box-shadow: 0 10px 20px rgba(255, 193, 7, 0.4);
+  transform: translateY(-3px);
+}

@@ -4,4 +4,7 @@ Thumbs.db
 .idea/
 node_modules/
 dist/
+.next/
+out/
 .env*
+next-env.d.ts

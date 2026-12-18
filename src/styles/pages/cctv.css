@@ -1,0 +1,261 @@
+.page-cctv .header-section {
+  position: relative;
+  background-image: url('/assets/img/cctvheader.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.page-cctv .header-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.page-cctv .header-content {
+  position: relative;
+  z-index: 2;
+}
+
+.page-cctv .header-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.page-cctv .header-subtitle {
+  font-size: 1.2rem;
+  margin-top: 30px;
+}
+
+.page-cctv .content-section {
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  color: white;
+  padding: 30px 0;
+  margin-top: 50px;
+}
+
+.page-cctv .content-text h1 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+}
+
+.page-cctv .content-text h1::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #8f6cf6;
+}
+
+.page-cctv .content-image {
+  text-align: center;
+}
+
+.page-cctv .content-image img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.page-cctv .feature-icon {
+  font-size: 2rem;
+  color: #007bff;
+}
+
+.page-cctv .applications-section {
+  background: #1c1c2e;
+  margin-top: 50px;
+  color: #fff;
+  padding: 60px 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.page-cctv .applications-section h5 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.page-cctv .applications-section p {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page-cctv .container1 {
+  margin-top: 50px;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+}
+
+.page-cctv .card-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 60px;
+  gap: 20px;
+}
+
+.page-cctv .application-card2 {
+  flex: 0 0 300px;
+  scroll-snap-align: start;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.page-cctv .application-card2:hover {
+  transform: translateY(-10px);
+}
+
+.page-cctv .application-card2 img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.page-cctv .application-card2 h3 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.page-cctv .application-card2 p {
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.page-cctv .application-card {
+  margin-bottom: 2rem;
+  border: none;
+  border-radius: 15px;
+  padding: 1.5rem;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.page-cctv .application-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.page-cctv .application-card img {
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  width: 100%;
+  height: auto;
+}
+
+.page-cctv .application-card h3 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.page-cctv .application-card p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.page-cctv .application-card ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.page-cctv .application-card ul li {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+}
+
+.page-cctv .application-card ul li::before {
+  content: "✔";
+  color: #3498db;
+  font-weight: bold;
+  margin-right: 0.75rem;
+}
+
+.page-cctv .application-card1 {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 40px;
+}
+
+.page-cctv .application-card1:hover {
+  transform: translateY(-10px);
+}
+
+.page-cctv .application-card1 h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #3498db;
+  margin-bottom: 20px;
+}
+
+.page-cctv .application-card1 ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.page-cctv .application-card1 ul li {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.page-cctv .application-card1 ul li i {
+  color: #3498db;
+  margin-right: 8px;
+}
+
+.page-cctv .accordion-item .accordion-button.collapsed {
+  background-color: white;
+  color: black;
+}
+
+.page-cctv .accordion-item .accordion-button:not(.collapsed) {
+  background-color: #d292ff;
+  color: white;
+}
+
+.page-cctv .accordion-button {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.page-cctv .faq-section p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  text-align: left;
+}
